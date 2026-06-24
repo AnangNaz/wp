@@ -1,0 +1,32 @@
+[
+    {
+        "kode":"C1",
+        "nama":"Lama Panen",
+        "bobot":"20",
+        "atribut":"Cost"
+    },
+    {
+        "kode":"C2",
+        "nama":"Ketahanan Hama",
+        "bobot":"25",
+        "atribut":"Benefit"
+    },
+    {
+        "kode":"C3",
+        "nama":"Harga Jual",
+        "bobot":"20",
+        "atribut":"Benefit"
+    },
+    {
+        "kode":"C4",
+        "nama":"Biaya Perawatan",
+        "bobot":"15",
+        "atribut":"Cost"
+    },
+    {
+        "kode":"C5",
+        "nama":"Produktivitas",
+        "bobot":"20",
+        "atribut":"Benefit"
+    }
+]
